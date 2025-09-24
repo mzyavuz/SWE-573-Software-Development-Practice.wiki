@@ -1,4 +1,6 @@
-# Welcome to the SWE-573-Software-Development-Practice wiki!
+#Home
+
+Welcome to the SWE-573-Software-Development-Practice wiki!
 
 This repository is prepared for the course <strong>SWE 573 – Software Development Practice at Boğaziçi University, Fall 2025.</strong>
 <br><strong>Instructor: Suzan Üsküdarlı</strong>
