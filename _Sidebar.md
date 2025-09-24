@@ -1,6 +1,4 @@
-## 📚 Sidebar
-
 - [Home](Home)
-- Research
-  - [Git](Git)
+- Research (Research)
+  - [Git](Research/Git)
   - [Wikidata](Wikidata)
