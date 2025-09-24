@@ -15,3 +15,9 @@ This repository and its wiki will provide:
 - Details and instructions for all the assignments
 - A place to share and keep track of my own research related to the course
 
+## About Issues Tags
+
+I have created new tags in order to label issues:
+- Research: The issues involves to obtain new information about a topic.
+- Programming: The issues involves or needs to write codes.
+
