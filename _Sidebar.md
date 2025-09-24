@@ -1,4 +1,4 @@
 - [Home](Home)
-- Research (Research)
-  - [Git](Research/Git)
+- [Research] (Research)
+  - [Git](Git)
   - [Wikidata](Wikidata)
