@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the SWE-573-Software-Development-Practice wiki!
 
 This repository is prepared for the course <strong>SWE 573 – Software Development Practice at Boğaziçi University, Fall 2025.</strong>
@@ -12,8 +10,8 @@ Currently, I am a Software Engineering student at Boğaziçi University and the 
 
 ## About This Repository
 
-This repository (and also wiki) will provide the information about the course learning outcomes, and also its assignments and my research.
-
-
-
+This repository and its wiki will provide:
+- Information about the course learning outcomes
+- Details and instructions for all the assignments
+- A place to share and keep track of my own research related to the course
 
