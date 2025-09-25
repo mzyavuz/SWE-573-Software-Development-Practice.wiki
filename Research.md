@@ -113,7 +113,7 @@ If you want to share your project at a point, you have to push it upstream.
 $ git push <remote> <branch>
 ~~~
 
-### References
+**References**
 1. <a name="1"></a> [Git Official Website](https://git-scm.com)
 
 # Wikidata
