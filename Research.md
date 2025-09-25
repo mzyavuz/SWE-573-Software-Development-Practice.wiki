@@ -119,7 +119,7 @@ $ git push <remote> <branch>
 # Wikidata
 Let's explore Wikidata and the differences between it and Wikipedia.
 
-Firstly, both Wikipedia and Wikidata are free to use and they belong to Wikimedia (a non-profit organization). [Wikidata](https://www.wikidata.org/wiki/Wikidata:Introduction), is a collecting structured data to provide support for [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia), [Wikimedia Commons](https://en.wikipedia.org/wiki/Wikimedia_Commons) and the other [Wikis](https://en.wikipedia.org/wiki/Wiki) of the [Wikimedia movement](https://www.wikidata.org/wiki/Help:Wikimedia), and to anyone in the world who has access to the Internet <sup>[[2]](#2)</sup>. On the other hand, Wikipedia is an encyclopedia contains articles written for humans to read. Wikidata doesn't contain articles, it is a database/index card contains specific, structured pieces of data.
+Firstly, both Wikipedia and Wikidata are free to use and they belong to Wikimedia (a non-profit organization). [Wikidata](https://www.wikidata.org/wiki/Wikidata:Introduction), is a collecting structured data to provide support for [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia), [Wikimedia Commons](https://en.wikipedia.org/wiki/Wikimedia_Commons) and the other [Wikis](https://en.wikipedia.org/wiki/Wiki) of the [Wikimedia movement](https://www.wikidata.org/wiki/Help:Wikimedia), and to anyone in the world who has access to the Internet <sup>[[1]](#2)</sup>. On the other hand, Wikipedia is an encyclopedia contains articles written for humans to read. Wikidata doesn't contain articles, it is a database/index card contains specific, structured pieces of data.
 
 In order to understand and examine Wikidata I asked a question to Gemini (a generative artificial intelligence chatbot developed by Google AI). 
 <br>**Question:** Consider the wikipedia as an Encyclopedia, What is Wikidata?
@@ -133,7 +133,7 @@ In order to understand and examine Wikidata I asked a question to Gemini (a gene
 | Language        | Each language has its own separate Wikipedia (English, Turkish, etc.).| A single, multilingual database that serves all languages at once.
 
 ## Wikidata REST API
-The Wikibase(Wikidata) REST API is an OpenAPI-based interface that lets applications interact with, retrieve, and edit Items, Properties, and Statements on Wikidata <sup>[[3]](#3)</sup>. Shortly, this REST API allows different software applications to read, write, and edit the data stored in Wikidata.
+The Wikibase(Wikidata) REST API is an OpenAPI-based interface that lets applications interact with, retrieve, and edit Items, Properties, and Statements on Wikidata <sup>[[2]](#3)</sup>. Shortly, this REST API allows different software applications to read, write, and edit the data stored in Wikidata.
 
 ### Use of API
 
