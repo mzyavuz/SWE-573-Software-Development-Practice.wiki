@@ -12,8 +12,8 @@ Currently, I am a Software Engineering student at Boğaziçi University and the 
 
 This repository and its wiki will provide:
 - Information about the course learning outcomes
-- Details and instructions for all the assignments
 - A place to share and keep track of my own research related to the course
+- Also a place to share and keep track of my project related to the course
 
 ## About Issues Tags
 
