@@ -57,7 +57,7 @@ $ git commit
 ~~~
 This will requires for a commit message so instead of that you can easily commit by using -m command:
 ~~~
-$ git commit -m "Your message."
+$ git commit -m "Your message about the work you have done."
 ~~~
 
 
