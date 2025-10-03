@@ -3,6 +3,9 @@ Welcome to the SWE-573-Software-Development-Practice wiki!
 This repository is prepared for the course <strong>SWE 573 – Software Development Practice at Boğaziçi University, Fall 2025.</strong>
 <br><strong>Instructor: Suzan Üsküdarlı</strong>
 
+## The Hive Project
+[Wiki Page of the Project](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project)
+
 ## About Me
 
 I am M.Zeynep Çakmakcı. I graduated from Boğaziçi University, Faculty of Education (Mathematics Education) in 2020.
