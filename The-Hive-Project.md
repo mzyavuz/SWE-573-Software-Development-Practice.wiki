@@ -30,6 +30,7 @@ a) Providers (The user who offers) <br>
   - When a provider accepts a "Need," the platform should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, etc.).
   - Providers should be able to evaluate the consumer after completing him/her "Need". 
   - After providers complete a "Need", they should fill out a survey about the "Need's" difficulty level, the relevance of the completed work to the original "Need" and the accuracy of its estimated time. Then, the specified number of TimeBank hours for that "Need" must be added to the provider's TimeBank balance.
+  - Providers should be able to set a "Available/Unavailable" status on their "Offers" to temporarily pause incoming requests without deleting the offer.
 
 
 <br>
@@ -62,10 +63,26 @@ a) Providers (The user who offers) <br>
 - Users should be able to display a global view of the most recently active threads across the entire Commons.
 - Users must be able to "report" a forum post or comment to moderators for violating community guidelines.
 - Admins should be able to see a list of reported contents.
+- Users should be able to edit or delete their own posts and comments within a reasonable time limit to correct mistakes.
 
 5) Developers
+- Developer must build a system that users can sign up, create "Offers" and "Needs", and find each other using the map and filters.
+- Developer must implement the TimeBank system so hours are securely tracked, reserved for active requests, and transferred upon completed exchanges.
+- Developer must create user roles with different permission levels in the database and ensuring the admin panel interface changes based on these roles (At first, there is only Admin role).
+- Developer must create the system by protecting private user data and passwords.
+- Developer must ensure the system correctly saves and retrieves information without errors or data loss during core operations. (Developer must test the core operations)
+- Developer should design the code in a way that allows for future features to be added without a complete rebuild.
+- Developer should add extra features only after the main system is perfectly functional.
 
 
 ## 2) Requirements Classification and Organization
+
 ## 3) Requirements Prioritization and Negotiation
+
+
 ## 4) Requirements Specification
+
+
+### Non-functional Requirements:
+- There must be a clear, step-by-step status flow for every "Need" (e.g., Open -> Provider Accepted -> In Progress -> Awaiting Consumer Confirmation -> Completed). Both parties should be able to see the current status.
+- The system must define a clear policy for dispute resolution. For example, if a consumer refuses to confirm completion, what happens? A rule is needed, such as: "If the consumer does not confirm or deny completion within 48 hours, the system will auto-confirm and transfer hours, but either party can flag it for admin review afterward."
