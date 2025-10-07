@@ -265,6 +265,29 @@ After Developing the Sub-Systems:
 * Developer should add extra features only after the main system is **perfectly** functional. (Ambiguity)
 
 ## 3) Requirements Prioritization and Negotiation
+During the lecture (07.10.2025) we are discuss the requirements (They were the questions but I wrote the answers):
+- The consumers must choose the provider (Delete the related requirements that conflict with that)
+- During negotiations providers and consumers should decide details (who brings violin, ingredients etc.)
+- Providers should also add due date to their offers. (expiration date)
+- Handshake should be done for both provider and consumer.
+- Offers should be minimum one hour.
+- Social Map should be prioritized area (neighborhood)
+- Not verified profiles but they can add their documents about security issues.
+- Non-registered users cannot report contents.
+- The number of people doesn't affect the amount of received hours when a need completed.
+- The nonlegal needs should be immediately reported and deleted. 
+- Online services are allowed.
+- Approval system after completed task (There is already a requirement written) Both provider and consumer should approve the completed task.
+- Same verification should be done (email, phone etc.)
+- Upper limit (10 hours). You cannot provide more hours.You have to offer need.
+- Flag the user (not ban) before delete the user. Inform the person why you are doing that (Already a requirement includes it). Warning first, then ban second strike.
+- There can be a super admin but doesn't have to be.
+- Recommendation of tags are allowed (also have a requirement already).
+- Semantic tags shouldn't be predefined. (So there are requirements conflicts with that, remove them)
+- There can be different tags for the completed tasks. (not on time, perfect timing, perfect job etc.) 
+> You can look different implementations of semantic tags.
+- Don't add something ginormous to the project (the project will not be finished)
+
 
 ## 4) Requirements Specification
 
