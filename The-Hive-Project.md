@@ -260,8 +260,9 @@ _Use a model of the system architecture to identify sub-systems and associate re
 During Developing the Sub-Systems:
 * Developer must ensure the system correctly saves and retrieves information without errors or data loss during core operations. (Developer must test the core operations)
 * Developer should design the code in a way that allows for future features to be added without a complete rebuild.
+
 After Developing the Sub-Systems:
-* Developer should add extra features only after the main system is perfectly functional.
+* Developer should add extra features only after the main system is **perfectly** functional. (Ambiguity)
 
 ## 3) Requirements Prioritization and Negotiation
 
