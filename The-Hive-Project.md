@@ -265,7 +265,7 @@ After Developing the Sub-Systems:
 * Developer should add extra features only after the main system is **perfectly** functional. (Ambiguity)
 
 ## 3) Requirements Prioritization and Negotiation
-During the lecture (07.10.2025) we are discuss the requirements (They were the questions but I wrote the answers):
+During the lecture (07.10.2025) we discussed the requirements (They were the questions but I wrote the answers):
 - The consumers must choose the provider (Delete the related requirements that conflict with that)
 - During negotiations providers and consumers should decide details (who brings violin, ingredients etc.)
 - Providers should also add due date to their offers. (expiration date)
