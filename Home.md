@@ -23,6 +23,7 @@ This repository and its wiki will provide:
 I have created new tags in order to label issues:
 - **Research:** The issues involves to obtain new information about a topic.
 - **Programming:** The issues involves or needs to write codes.
+- **Diagram:** The issues include representations of components, relationships, and system interactions.
 
 ## [Research](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research)
 - [Git](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#git)
