@@ -443,9 +443,9 @@ After Sub-System Development
 > Don't ADD something ginormous to the project (the project will not be finished)
 
 ### Prioritize with MoSCoW Method
-<img width="1500" height="1000" alt="image" src="https://github.com/user-attachments/assets/842b19b3-8691-42d9-9a40-f073f2262bb9" />
+<img width="740" height="450" alt="image" src="https://github.com/user-attachments/assets/842b19b3-8691-42d9-9a40-f073f2262bb9" />
 
-1) Must Have
+#### 1) Must Have
 User Management & Authentication
 - Neighbors should be able to register for a new account using an email and password.
 > A unique username and phone number are "could have".
@@ -511,7 +511,7 @@ Development Requirements
 - Developer must test core operations thoroughly.
 - Developer should design the code to allow future features without complete rebuilds.
 
-2) Should Have
+#### 2) Should Have
 User Management & Authentication
 - Users should be able to update their profile.
 - Users should be able to report another user or a specific "Offer"/"Need" for violating community guidelines.
@@ -524,9 +524,6 @@ Semantic Tags
 - Users should be able to tag forum posts with the platform’s existing semantic tags.
 - After a task is completed, both the consumer and provider should be able to add descriptive tags about the exchange (e.g., “perfect timing,” “great communication,” “not as described”).
 
-TimeBank Currency
--
-
 Community Forums
 - Admins should be able to create categories and sub-forums.
 - Users should be able to create discussion threads and reply to existing threads.
@@ -536,7 +533,7 @@ Community Forums
 Admin & Moderation Dashboard
 - Admins should be able to see a dashboard of platform metrics, including: Total active exchanges, Ratio of "Offers" to "Needs", Average TimeBank balance, Reports of violations
 
-3) Could Have
+#### 3) Could Have
 User Management & Authentication
 - Neighbors should be able to register for a new account using a unique username, email, phone number and password.
 - The system should verify a neighbor's account via email and phone number upon registration.
@@ -546,22 +543,12 @@ User Management & Authentication
 The Service Map (Offers and Needs)
 - If a consumer rejects requests from a certain number of providers in a row, the "Need" will be deleted and the consumer will be banned for a short period of time. (Ambiguity)
 
-Semantic Tags
--
-
-TimeBank Currency
--
-
 Community Forums
 - Users should be able to upload images and videos from their computer or cloud storage.
 - Users should be able to link directly to an "Offer" or "Need" from the Service Map within a forum post.
 - Users should be able to search threads and posts by keyword, author, or tag.
-- Users should be able to edit or delete their own posts and comments within a reasonable time limit. (Ambiguity)
-
-Admin & Moderation Dashboard
--
-
-4)Won't Have
+- Users should be able to edit or delete their own posts and comments within a reasonable time limit. (Ambiguity).
+#### 4) Won't Have
 - Developer should add extra features only after the main system is perfectly functional.
 
 
