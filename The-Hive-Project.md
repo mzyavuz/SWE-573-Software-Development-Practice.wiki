@@ -288,6 +288,160 @@ During the lecture (07.10.2025) we discussed the requirements (They were the que
 > You can look different implementations of semantic tags.
 - Don't add something ginormous to the project (the project will not be finished)
 
+### New Requirements according to above statements:
+<br>**Delete:** Consumers should be able to decide whether their "Needs" can be accepted directly or must first be approved by them.
+<br>**New:**
+- Consumers should be able to review applications from providers for their "Need" and select one to initiate an exchange.
+- Providers should approve the consumer for their "Offers".
+- Providers should be able to view "Needs" and submit an application to fulfill them.
+
+**Change:** When a provider accepts a "Need," the platform should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, etc.).
+
+**New:**
+- The system should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, who brings the required materials etc.) when a provider accepts a "Need".
+- The system should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, who brings the required materials etc.) when a consumer accepts an "Offer".
+
+**New:**
+- Providers should be able to set an expiration date for their "Offers".
+
+**New:**
+- All "Offers" and "Needs" should have a minimum value of one hour.
+
+**Change:** Users should be able to see all or filtered "Offers" and "Needs" on the map of their neighborhood and change the range of the map. (Ambiguity)
+
+**New:**
+- Users should be able to see "Offers" and "Needs" on a map centered on their neighborhood by default.
+- Users should be able to change the search range of the Map. (Ambiguity)
+
+**New:**
+- Users should be able to upload _optional_ documents to their profile for security or verification purposes.
+
+**Delete:** Users should be able to report another user or a specific "Offer"/"Need" for violating community guidelines.
+
+**New:**
+- Logged-in users should be able to report another user or a specific "Offer"/"Need" for violating community guidelines.
+
+**New:**
+- The number of people involved in a task does not affect the amount of hours exchanged.
+
+**New:**
+- Admins should be able to immediately delete any "Offer" or "Need" that is reported as non-legal and flag the user who posted it.
+
+**New:**
+- Users should be able to specify if a service ("Offer" or "Need") is online or in-person.
+
+**Change:** After providers complete a "Need", the specified number of TimeBank hours for that "Need" must be added to the provider's TimeBank balance.
+
+**New:**
+- After a task is marked as finished, both the consumer and the provider must approve its completion to trigger the time transfer.
+
+**New:**
+- The system should verify a user's account via email or phone number upon registration.
+
+**New:**
+- A user's TimeBank balance cannot exceed 10 hours. (They must first spend hours by creating a "Need" in order to earn more).
+
+**Change:** Admins should be able to see all evaluations and should be able to ban any user.
+
+**New:**
+- Admins should be able to send a formal warning to a user before enacting a ban, with a clear reason for the warning.
+- Admins should be able to ban any user after a prior warning has been issued.
+
+**New:**
+- Developer must create user roles with different permission levels, starting with an "Admin" role.
+
+**Change:** Providers should be able to label their "Offers" by selecting a semantic tag.
+
+**New:**
+- Providers should be able to select one or more existing semantic tags from a list to label their "Offers".
+- Consumers should be able to select one or more existing semantic tags from a list to label their "Needs".
+- The system should allow logged-in users (Providers & Consumers) to search or filter the list of existing tags by typing.
+- Logged-in Users (Providers & Consumers) should be able to create and add a new semantic tag if it does not already exist in the list.
+
+**New:**
+- The consumer/provider should be able to add descriptive tags about the exchange (e.g., "perfect timing", "great communication", "not as described"), after a task is completed.
+
+### Requirements after negotiation
+1. User Management & Authentication
+- Neighbors should be able to register for a new account using a unique username, email, phone number and password.
+- The system should verify a neighbor's account via email or phone number upon registration.
+- Users should have one time unit when they register.
+- A registered user should be able to log in to the system using their username and password.
+- Users should be able to update their profile.
+- Users should be able to upload optional documents to their profile for security or verification purposes.
+- Users should be able to report another user or a specific "Offer"/"Need" for violating community guidelines.
+- Developer must build a system where users can sign up.
+- Developer must create user roles with different permission levels, starting with an Admin role, and ensure the admin panel interface changes based on these roles.
+- Developer must protect private user data and passwords.
+
+2. The Service Map (Offers and Needs)
+- Neighbors and users should be able to search "Offers" and "Needs" by filtering with tags, dates, days, and values in hours.
+- Neighbors and users should be able to see "Offers" and "Needs" on a map centered on their neighborhood by default.
+- Neighbors and users should be able to change the search range of the map. (Ambiguity)
+- Providers should be able to create, update, and delete their "Offers".
+- Providers should be able to set an expiration date for their "Offers".
+- Users should be able to specify whether a service ("Offer" or "Need") is online or in-person.
+- Providers should be able to set their "Offers" to Available/Unavailable to temporarily pause incoming requests.
+- Providers should be able to view "Needs" and submit an application to fulfill them.
+- Consumers should be able to review applications from providers for their "Needs" and select one to initiate an exchange.
+- When a provider accepts a "Need", the system should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, who brings required materials, etc.).
+- When a consumer accepts an "Offer", the system should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, who brings required materials, etc.).
+- Providers should approve consumers for their "Offers".
+- Providers should be able to evaluate the consumer after completing their "Need".
+- Consumers should be able to evaluate the provider after their "Need" is completed.
+- After providers complete a "Need", they should fill out a survey about the difficulty level, relevance to the original "Need," and the accuracy of its estimated time.
+- If a consumer rejects requests from a certain number of providers in a row, the "Need" will be deleted and the consumer will be banned for a short period of time. (Ambiguity)
+- All "Offers" and "Needs" must have a minimum value of one hour.
+- Developer must build a system where users can create "Offers" and "Needs", and find each other using the map and filters.
+3. Semantic Tags
+- Admins should be able to add, edit, and delete semantic tags, and view suggested tags from users.
+- Users should be able to tag forum posts with the platform’s existing semantic tags.
+- Providers should be able to select one or more existing semantic tags from a list to label their "Offers".
+- Consumers should be able to select one or more existing semantic tags from a list to label their "Needs".
+- Users should be able to search or filter the tag list by typing.
+- Users should be able to create and add a new semantic tag if it does not already exist in the list.
+- After a task is completed, both the consumer and provider should be able to add descriptive tags about the exchange (e.g., “perfect timing,” “great communication,” “not as described”).
+4. TimeBank Currency
+- Users should be able to see their current TimeBank balance (hours earned and available) in their profile and dashboard.
+- When a consumer creates a "Need," the specified TimeBank hours must be temporarily reserved (locked).
+- Consumers must define the latest date of a "Need"; after that date, reserved hours must be unlocked and the "Need" becomes passive (expired).
+- Consumers should receive a notification and must confirm the completion of a "Need" before hours are transferred.
+- After a task is marked as finished, both consumer and provider must approve its completion to trigger the time transfer.
+- After completion and approval, the specified number of TimeBank hours must be added to the provider’s balance.
+- A user's TimeBank balance cannot exceed 10 hours. (They must first spend hours by creating a "Need" to earn more)
+- Developer must ensure the TimeBank system securely tracks, reserves, and transfers hours for exchanges.
+- The number of people involved in a task does not affect the amount of hours exchanged.
+5. Community Forums
+- Admins should be able to create categories and sub-forums.
+- Users should be able to create discussion threads and reply to existing threads.
+- Users should be able to upload images and videos from their computer or cloud storage.
+- Users should be able to link directly to an "Offer" or "Need" from the Service Map within a forum post.
+- Users should be able to search threads and posts by keyword, author, or tag.
+- Users should have a personal activity feed showing posts from threads they participate in or forums they follow.
+- Neighbors and Users should be able to view a global list of the most recently active threads.
+- Users should be able to edit or delete their own posts and comments within a reasonable time limit. (Ambiguity)
+- Users must be able to report a post or comment to moderators for violations.
+6. Admin & Moderation Dashboard
+- Admins should be able to view lists of all users, consumers, and providers.
+- Admins should be able to view all (active and passive) "Offers" and "Needs".
+- Admins should be able to deactivate "Offers" or "Needs" with a statement to the user.
+- Admins should be able to send a formal warning to a user before enacting a ban, with a clear reason.
+- Admins should be able to ban any user after a prior warning has been issued.
+- Admins should be able to immediately delete any "Offer" or "Need" reported as non-legal and flag the user who posted it.
+- Admins should be able to view all evaluations.
+- Admins should be able to see a dashboard of platform metrics, including: Total active exchanges, Ratio of "Offers" to "Needs", Average TimeBank balance, Reports of violations
+- Admins should be able to see a list of reported contents.
+
+7. Development Requirements
+During Sub-System Development
+- Developer must ensure all data is saved and retrieved correctly without loss or corruption.
+- Developer must test core operations thoroughly.
+- Developer should design the code to allow future features without complete rebuilds.
+
+After Sub-System Development
+- Developer should add extra features only after the main system is perfectly functional. (Ambiguity) 
+> Don't ADD something ginormous to the project (the project will not be finished)
+
 
 ## 4) Requirements Specification
 
