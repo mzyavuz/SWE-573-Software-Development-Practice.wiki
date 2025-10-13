@@ -442,6 +442,128 @@ After Sub-System Development
 - Developer should add extra features only after the main system is perfectly functional. (Ambiguity) 
 > Don't ADD something ginormous to the project (the project will not be finished)
 
+### Prioritize with MoSCoW Method
+<img width="1500" height="1000" alt="image" src="https://github.com/user-attachments/assets/842b19b3-8691-42d9-9a40-f073f2262bb9" />
+
+1) Must Have
+User Management & Authentication
+- Neighbors should be able to register for a new account using an email and password.
+> A unique username and phone number are "could have".
+- The system should verify a neighbor's account via email upon registration. 
+> Changed the requirement a little bit since phone number verification is not must have for the system. (Phone number is could have)
+- Users should have one time unit when they register.
+- A registered user should be able to log in to the system using their email and password.
+> At first it should be email. (Username is could have)
+- Developer must build a system where users can sign up.
+- Developer must create user roles with different permission levels, starting with an Admin role, and ensure the admin panel interface changes based on these roles.
+- Developer must protect private user data and passwords.
+
+The Service Map (Offers and Needs)
+- Neighbors and users should be able to search "Offers" and "Needs" by filtering with tags, dates, days, and values in hours.
+- Neighbors and users should be able to see "Offers" and "Needs" on a map centered on their neighborhood by default.
+- Providers should be able to create, update, and delete their "Offers".
+- Providers should be able to set an expiration date for their "Offers".
+- Users should be able to specify whether a service ("Offer" or "Need") is online or in-person.
+- Providers should be able to view "Needs" and submit an application to fulfill them.
+- Consumers should be able to review applications from providers for their "Needs" and select one to initiate an exchange.
+- When a provider accepts a "Need", the system should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, who brings required materials, etc.).
+- When a consumer accepts an "Offer", the system should automatically facilitate a private messaging channel between the provider and consumer to coordinate details (location, timing, who brings required materials, etc.).
+- Providers should approve consumers for their "Offers".
+- Providers should be able to evaluate the consumer after completing their "Need".
+- Consumers should be able to evaluate the provider after their "Need" is completed.
+- After providers complete a "Need", they should fill out a survey about the difficulty level, relevance to the original "Need," and the accuracy of its estimated time.
+- All "Offers" and "Needs" must have a minimum value of one hour.
+- Developer must build a system where users can create "Offers" and "Needs", and find each other using the map and filters.
+
+Semantic Tags
+- Admins should be able to add, edit, and delete semantic tags, and view suggested tags from users.
+- Providers should be able to select one or more existing semantic tags from a list to label their "Offers".
+- Consumers should be able to select one or more existing semantic tags from a list to label their "Needs".
+- Users should be able to search or filter the tag list by typing.
+- Users should be able to create and add a new semantic tag if it does not already exist in the list.
+
+TimeBank Currency
+- Users should be able to see their current TimeBank balance (hours earned and available) in their profile and dashboard.
+- When a consumer creates a "Need," the specified TimeBank hours must be temporarily reserved (locked).
+- Consumers must define the latest date of a "Need"; after that date, reserved hours must be unlocked and the "Need" becomes passive (expired).
+- Consumers should receive a notification and must confirm the completion of a "Need" before hours are transferred.
+- After a task is marked as finished, provider must approve its completion to trigger the time transfer.
+- After completion and approval, the specified number of TimeBank hours must be added to the provider’s balance.
+- A user's TimeBank balance cannot exceed 10 hours. (They must first spend hours by creating a "Need" to earn more)
+- Developer must ensure the TimeBank system securely tracks, reserves, and transfers hours for exchanges.
+- The number of people involved in a task does not affect the amount of hours exchanged.
+
+Community Forums
+- Neighbors and Users should be able to view a global list of the most recently active threads.
+
+Admin & Moderation Dashboard
+- Admins should be able to view lists of all users, consumers, and providers.
+- Admins should be able to view all (active and passive) "Offers" and "Needs".
+- Admins should be able to deactivate "Offers" or "Needs" with a statement to the user.
+- Admins should be able to send a formal warning to a user before enacting a ban, with a clear reason.
+- Admins should be able to ban any user after a prior warning has been issued.
+- Admins should be able to immediately delete any "Offer" or "Need" reported as non-legal and flag the user who posted it.
+- Admins should be able to view all evaluations.
+- Admins should be able to see a list of reported contents.
+
+Development Requirements
+- Developer must ensure all data is saved and retrieved correctly without loss or corruption.
+- Developer must test core operations thoroughly.
+- Developer should design the code to allow future features without complete rebuilds.
+
+2) Should Have
+User Management & Authentication
+- Users should be able to update their profile.
+- Users should be able to report another user or a specific "Offer"/"Need" for violating community guidelines.
+
+The Service Map (Offers and Needs)
+- Neighbors and users should be able to change the search range of the map. (Ambiguity)
+- Providers should be able to set their "Offers" to Available/Unavailable to temporarily pause incoming requests.
+
+Semantic Tags
+- Users should be able to tag forum posts with the platform’s existing semantic tags.
+- After a task is completed, both the consumer and provider should be able to add descriptive tags about the exchange (e.g., “perfect timing,” “great communication,” “not as described”).
+
+TimeBank Currency
+-
+
+Community Forums
+- Admins should be able to create categories and sub-forums.
+- Users should be able to create discussion threads and reply to existing threads.
+- Users should have a personal activity feed showing posts from threads they participate in or forums they follow.
+- Users must be able to report a post or comment to moderators for violations.
+
+Admin & Moderation Dashboard
+- Admins should be able to see a dashboard of platform metrics, including: Total active exchanges, Ratio of "Offers" to "Needs", Average TimeBank balance, Reports of violations
+
+3) Could Have
+User Management & Authentication
+- Neighbors should be able to register for a new account using a unique username, email, phone number and password.
+- The system should verify a neighbor's account via email and phone number upon registration.
+- A registered user should be able to log in to the system using their email, phone number or username and password.
+- Users should be able to upload optional documents to their profile for security or verification purposes.
+
+The Service Map (Offers and Needs)
+- If a consumer rejects requests from a certain number of providers in a row, the "Need" will be deleted and the consumer will be banned for a short period of time. (Ambiguity)
+
+Semantic Tags
+-
+
+TimeBank Currency
+-
+
+Community Forums
+- Users should be able to upload images and videos from their computer or cloud storage.
+- Users should be able to link directly to an "Offer" or "Need" from the Service Map within a forum post.
+- Users should be able to search threads and posts by keyword, author, or tag.
+- Users should be able to edit or delete their own posts and comments within a reasonable time limit. (Ambiguity)
+
+Admin & Moderation Dashboard
+-
+
+4)Won't Have
+- Developer should add extra features only after the main system is perfectly functional.
+
 
 ## 4) Requirements Specification
 
