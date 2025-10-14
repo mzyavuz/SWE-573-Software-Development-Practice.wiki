@@ -560,13 +560,11 @@ Community Forums
 
 
 ## 4) Requirements Specification
-
-
-### Non-functional Requirements:
+> Notes:
 > - There must be a clear, step-by-step status flow for every "Need" (e.g., Open -> Provider Accepted -> In Progress -> Awaiting Consumer > Confirmation -> Completed). Both parties should be able to see the current status.
 > - The system must define a clear policy for dispute resolution. For example, if a consumer refuses to confirm completion, what happens? > A rule is needed, such as: "If the consumer does not confirm or deny completion within 48 hours, the system will auto-confirm and >transfer hours, but either party can flag it for admin review afterward."
 
-#### Functional Requirements
+### Functional Requirements
 
 1) User Management & Authentication
 
@@ -676,7 +674,7 @@ AM-3 User Moderation:
 AM-4 Illegal Content Takedown: 
 <br>Admins shall be able to immediately delete any content reported as illegal and flag the user who posted it for further review.
 
-#### Non-Functional Requirements (NFR)
+### Non-Functional Requirements (NFR)
 
 Security
 <br>NFR-1.1 Data Protection: 
