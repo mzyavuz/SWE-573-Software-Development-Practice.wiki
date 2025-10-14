@@ -4,3 +4,7 @@
   - [Wikidata](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#wikidata)
 - [The Hive Project](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project)
   - [Requirements Elicitation and Analysis](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#requirements-elicitation-and-analysis)
+    - [Requirements Discovery](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#1-requirements-discovery)
+    - [Requirements Classification and Organization](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#2-requirements-classification-and-organization)
+    - [Requirements Prioritization and Negotiation](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#3-requirements-prioritization-and-negotiation)
+    - [Requirements Specification](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#4-requirements-specification)
