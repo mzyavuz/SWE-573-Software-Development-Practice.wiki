@@ -1,9 +1,9 @@
 Page:
-[Requirements Elicitation and Analysis](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project/#requirements-elicitation-and-analysis)
-<br>1)[Requirements Discovery](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project/#1-requirements-discovery)
-<br>2)[Requirements Classification and Organization](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project/_edit#2-requirements-classification-and-organization)
-<br>3)[Requirements Prioritization and Negotiation](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project/#3-requirements-prioritization-and-negotiation)
-<br>4)[Requirements Specification](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project/#4-requirements-specification)
+[Requirements Elicitation and Analysis](#requirements-elicitation-and-analysis)
+<br>1)[Requirements Discovery](#1-requirements-discovery)
+<br>2)[Requirements Classification and Organization](#2-requirements-classification-and-organization)
+<br>3)[Requirements Prioritization and Negotiation](#3-requirements-prioritization-and-negotiation)
+<br>4)[Requirements Specification](#4-requirements-specification)
 
 # Requirements Elicitation and Analysis
 
