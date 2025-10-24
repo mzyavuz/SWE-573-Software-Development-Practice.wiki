@@ -8,3 +8,4 @@
     - [Requirements Classification and Organization](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#2-requirements-classification-and-organization)
     - [Requirements Prioritization and Negotiation](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#3-requirements-prioritization-and-negotiation)
     - [Requirements Specification](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#4-requirements-specification)
+  - [Scenarios & Mockups](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#scenarios--mockups)
