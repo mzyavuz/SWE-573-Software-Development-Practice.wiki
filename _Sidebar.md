@@ -2,6 +2,7 @@
 - [Research](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research)
   - [Git](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#git)
   - [Wikidata](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#wikidata)
+  - [Dcoker](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#dcoker)
 - [The Hive Project](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project)
   - [Requirements Elicitation and Analysis](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#requirements-elicitation-and-analysis)
     - [Requirements Discovery](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/The-Hive-Project#1-requirements-discovery)
