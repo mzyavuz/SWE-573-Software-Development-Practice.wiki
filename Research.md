@@ -2,6 +2,7 @@ In this page, I will document my studies and research about:
 
 1) [Git](#Git)
 2) [Wikidata](#Wikidata)
+3) [Docker](#Docker)
 <br>
 
 # Git
@@ -485,3 +486,13 @@ Response:
 2. <a name="3"></a> [Wikidata:REST API](https://www.wikidata.org/wiki/Wikidata:REST_API)
 3. <a name="4"></a> [Wikidata:REST API - Authentication](https://www.wikidata.org/wiki/Wikidata:REST_API/Authentication)
 4. <a name="5"></a> [OpenAPI definition of Wikibase REST API](https://doc.wikimedia.org/Wikibase/master/js/rest-api/#/)
+
+
+# Docker
+
+## What is Docker?
+
+## How can I use it?
+
+## How it can be used for Hive Project?
+
