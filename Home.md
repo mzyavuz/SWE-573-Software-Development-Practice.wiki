@@ -24,6 +24,8 @@ I have created new tags in order to label issues:
 - **Research:** The issues involves to obtain new information about a topic.
 - **Programming:** The issues involves or needs to write codes.
 - **Diagram:** The issues include representations of components, relationships, and system interactions.
+- **Setup:** The issues include building a new establishment.
+- **Testing:** The issues involves writing test for the software functions.
 
 ## [Research](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research)
 - [Git](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#git)
