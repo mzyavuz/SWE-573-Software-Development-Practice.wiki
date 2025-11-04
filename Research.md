@@ -491,8 +491,147 @@ Response:
 # Docker
 
 ## What is Docker?
+Docker is a platform that uses containers to make it easier to create, deploy, and run applications.
+> Containers are lightweight, contain everything needed to run the application, and let you run many containers simultaneously on a given host without relying on what's installed on the host.
+
+Think of a container like a standardized shipping container. Just as a shipping container can hold any type of cargo and be transported by any ship or train, a Docker container packages an application and all its dependencies (code, libraries, settings, system tools) into a single, standardized unit. This unit can then be run on any machine that has Docker installed, regardless of the underlying operating system.
+
+<img width="1233" height="651" alt="image" src="https://github.com/user-attachments/assets/a95035d8-1035-496d-918d-e6e87557cf31" />
 
 ## How can I use it?
+**Consistency ("It works on my machine"):** Docker solves the classic problem where code works on a developer's computer but fails on a test or production server. Because the container includes the application and all its dependencies, it runs exactly the same way everywhere.
+
+**Isolation:** Each container runs in its own isolated environment. This means you can run multiple applications or services on the same machine without worrying about them interfering with each other or having conflicting dependencies.
+
+**Simplified Setup:** A new developer can get your project running with a few simple Docker commands (like docker-compose up). They don't need to manually install and configure a database, a specific version of a programming language, or other dependencies on their machine. Everything is defined in a Dockerfile and a docker-compose.yml file.
+
+**Portability:** You can build your containerized application once and run it on any system that supports Docker, including macOS, Windows, Linux, and various cloud providers (AWS, Azure, Google Cloud).
+
+**Lightweight:** Containers are much more lightweight and faster than traditional virtual machines (VMs) because they share the host machine's operating system kernel instead of requiring a full guest OS for each instance.
 
 ## How it can be used for Hive Project?
+1. Install Docker Desktop
 
+Before anything else, you need to have Docker installed on your computer. The best way to do this is by installing Docker Desktop. It provides the Docker Engine (the core runtime) and command-line tools like docker and docker-compose.
+[Install Docker](https://docs.docker.com/get-started/get-docker/)
+
+2. Decide Technology Stack
+
+- Frontend: HTML/CSS/JS
+- Backend: Python
+- Database: PostgreSQL
+
+3. Structure Project Directory
+
+[How to use PostgreSQL with Docker & Python (also Web UI)](https://www.youtube.com/watch?v=nlk0QlPdbcY)
+
+First, I have created a folder called The Hive at my repository. Then I have created docker-compose.yml file.
+
+> When I created the docker-compose.yml file, the Visual Studio Code recommended to install Container Tools extension.
+
+According to this video, I wrote this lines at my docker-compose.yml file:
+```
+services:
+  database:
+    image: postgres
+    ports:
+      - "5432:5432"
+    restart: always
+    environment:
+      POSTGRES_USER: docker
+      POSTGRES_PASSWORD: docker
+      POSTGRES_DB: exampledb
+
+  adminer:
+    image: adminer
+    restart: always
+    depends_on:
+      - database
+    ports:
+      - 8080:8080
+```
+
+
+Then I wrote this command to the terminal of the project:
+docker-compose up -d
+
+The command starts your PostgreSQL database and the Adminer database management tool, running them in the background so you can continue to use your terminal.
+- docker-compose: This is the command-line tool that reads and executes instructions from your docker-compose.yml file.
+- up: This sub-command tells Docker to create and start the containers for all the services defined in your file
+In our case:
+1) Look for the postgres and adminer images on your local machine. If they don't exist, it will download them from Docker Hub.
+2) Create a container for the database service using the postgres image. It will configure it with the specified environment variables (POSTGRES_USER, etc.) and map port 5432 on your Mac to port 5432 inside the container.
+3) Create a container for the adminer service. It will wait for the database container to start first (because of depends_on), and then map port 8080 on your Mac to port 8080 inside the container.
+4) Create a default network that allows the adminer and database containers to find and communicate with each other.
+
+- -d: This flag stands for "detached mode". It runs the containers in the background.
+
+After starting the containers, the command will finish and return control of your terminal to you.
+The containers will continue running in the background until you manually stop them (e.g., with docker-compose down).
+
+<img width="1000" height="609" alt="Screenshot 2025-11-04 at 16 15 21" src="https://github.com/user-attachments/assets/1b306a28-1276-4989-8feb-1d4494c9d5d3" />
+Now, you can see the containers of the Hive Project from the Docker Desktop.
+
+Also, at the terminal:
+```
+[+] Running 32/32
+ ✔ database Pulled                                              30.0s 
+ ✔ adminer Pulled                                               20.9s 
+[+] Running 3/3
+ ✔ Network thehive_default       Cr...                           0.0s 
+ ✔ Container thehive-database-1  Started                         0.8s 
+ ✔ Container thehive-adminer-1   Started                         0.3s 
+```
+
+When you navigate to http://localhost:8080 in your web browser, you will see the Adminer login page.
+To connect to your PostgreSQL database, use the following credentials on that page:
+
+System: PostgreSQL
+Server: database (This is the service name from your docker-compose.yml)
+Username: docker
+Password: docker
+Database: exampledb
+After logging in, you'll be able to manage your exampledb database directly from your browser.
+
+<img width="694" height="609" alt="Screenshot 2025-11-04 at 16 39 10" src="https://github.com/user-attachments/assets/152eaff8-b69f-47a6-a1f3-25e41a1173b1" />
+
+After this section, I am going to modify the files, database, tables etc. according to my Hive Project.
+
+For example, I am going to create a table called "semantic tags" instead of students (from video).
+
+<img width="694" height="381" alt="Screenshot 2025-11-04 at 16 42 43" src="https://github.com/user-attachments/assets/91150afe-d06e-4438-bb81-8deb1e94895d" />
+
+Now, in order to interact with a PostgreSQL database, I have created demo.py file. (psycopg2 library is used)
+```
+# https://www.psycopg.org/docs/usage.html
+import psycopg2
+
+# Connect to existing database
+conn = psycopg2.connect(
+    database="exampledb",
+    user="docker",
+    password="docker",
+    host="0.0.0.0"
+)
+
+# Open cursor to perform database operation
+cur = conn.cursor()
+
+# Query the database 
+cur.execute("SELECT * FROM semantic_tags;")
+rows = cur.fetchall()
+for row in rows:
+    print(row)
+
+# Close communications with database
+cur.close()
+conn.close()
+```
+Since psycopg2 is not installed, I command "pip install psycopg2" to install it.
+
+In order to see the rows, we need to add some of them. Therefore, I have added these lines before "# Query the database section" of the code.
+```
+cur.execute("INSERT INTO semantic_tags (name) VALUES (%s);", ("moving",))
+```
+
+Now, when I compile the file (with python3 demo.py) I can see the (1, 'moving') line at the terminal.
