@@ -1,4 +1,7 @@
 - [Home](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki)
+- [Milestones & Reports](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/Milestones-&-Reports)
+  - [Customer Presentation Milestone Report](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/Milestones-&-Reports#customer-presentation-milestone-report)
+  - [Work Plan for Last Customer Presentation](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/Milestones-&-Reports#work-plan-for-last-customer-presentation)
 - [Research](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research)
   - [Git](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#git)
   - [Wikidata](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/wiki/research/#wikidata)
