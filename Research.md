@@ -3,6 +3,8 @@ In this page, I will document my studies and research about:
 1) [Git](#Git)
 2) [Wikidata](#Wikidata)
 3) [Docker](#Docker)
+4) [Unit Test](#UnitTest)
+
 <br>
 
 # Git
@@ -635,3 +637,87 @@ cur.execute("INSERT INTO semantic_tags (name) VALUES (%s);", ("moving",))
 ```
 
 Now, when I compile the file (with python3 demo.py) I can see the (1, 'moving') line at the terminal.
+
+
+# UnitTest
+
+## What is Unit Testing?
+Unit Testing is a software testing method where individual units or components of a software—usually functions or methods—are tested in isolation to determine if they are fit for use. The goal is to validate that each unit of the software code performs as expected.
+
+Unlike integration testing (which checks how parts work together), unit testing focuses on the smallest testable parts of an application.
+
+## Case Study: The MemeBuilder Project
+
+To understand unit testing in practice, we will look at the MemeBuilder application.
+- Goal: A collaborative app where users submit text/images to build a meme round-by-round.
+- The Class: MemeBuilder (in meme_builder.py)
+- The Test Suite: TestMemeBuilder (in test_meme_builder.py)
+- The Testing Framework: I used pytest, a popular testing framework for Python, due to its simple syntax and powerful features.
+
+## The Implementation Process
+My approach to testing followed a "Start Simple, Scale Up" philosophy, often mirroring the Test-Driven Development (TDD) cycle.
+
+### Phase 1: Starting Simple
+The best way to begin is by testing the most basic "happy path" (expected behavior) and simple edge cases. This builds confidence before tackling complex logic.
+
+#### Example: Validating Input Length
+I needed to ensure that meme text wasn't too short.
+Test Case: test_submit_component_too_short
+Logic: Submitting "NO" (2 chars) should fail.
+```
+def test_submit_component_too_short(self):
+    # "NO" (2 chars) should return False
+    result = self.builder.submit_component("bob", "NO")
+    assert result is False
+```
+
+### Phase 2: Scaling to Complexity
+Once the basic units were verified, I moved to testing the entire workflow. This ensures that the state of the object is maintained correctly over time.
+
+#### Example: A Full Game Round
+Test Case: test_complete_meme_three_rounds
+Logic: Simulate 3 full rounds of submissions and voting to ensure the final meme has exactly 3 components.
+```
+def test_complete_meme_three_rounds(self):
+    # Round 1
+    self.builder.submit_component("alice", "WHEN YOU WRITE TESTS")
+    self.builder.cast_vote("bob", "alice")
+    self.builder.finalize_round()
+    
+    # ... (Rounds 2 & 3) ...
+    
+    # Verification
+    assert self.builder.is_meme_complete() == True
+    meme = self.builder.get_meme()
+    assert len(meme) == 3
+```
+
+### Phase 3: The TDD Cycle (Fail -> Fix -> Pass)
+A critical part of the process was encountering failures and fixing them. I learned that a failing test is not a mistake—it's a requirement list.
+
+#### The Incident
+When writing test_submit_valid_component, I encountered this error:
+AttributeError: 'MemeBuilder' object has no attribute 'get_current_contributions'
+The Fix:I realized my test expected a way to read the data that wasn't there yet. I went back to meme_builder.py and implemented the missing getter method:# Added to meme_builder.py in response to test failure
+def get_current_contributions(self):
+    return self.current_contributions
+
+## Key Learnings & Best Practices
+
+### 🛠️ Leveraging Tools
+VSCode Autocomplete: I used the IDE's autocomplete features not just for speed, but for discovery. It helped suggest assert methods and structure, teaching me syntax as I typed.
+
+### 📝 Naming Conventions
+Descriptive Names: Test functions should read like sentences.Bad: test_1()Good: test_submit_empty_component_rejected()Why: When a test fails, the function name tells you exactly what broke without needing to read the code.
+
+### 🧪 Data Selection
+Realistic Scenarios: It is important to use data that reflects real usage. I used actual meme text (e.g., "WHEN THE CODE WORKS") rather than random strings like "asdf". This makes the tests easier to understand and debug.
+
+Edge Cases: I explicitly designed tests for boundary conditions:
+Empty strings ("")
+Minimum length strings ("LOL")
+Ties in voting (what happens if two people get 2 votes?)
+
+## Summary
+
+Through the development of MemeBuilder, I learned that unit tests are more than just a verification step; they are a design tool. They force you to think about how your code will be used, handle edge cases gracefully, and provide a safety net that allows you to refactor and expand your application with confidence.
