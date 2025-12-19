@@ -1,5 +1,7 @@
 
-This section contains all the final documentation for the Hive project:
+> This section contains all the final documentation for the Hive project.
+
+To see all files: [Deliverables](https://github.com/mzyavuz/SWE-573-Software-Development-Practice/tree/main/Deliverables)
 
 | # | Deliverable | Description | Link |
 |---|-------------|-------------|------|
