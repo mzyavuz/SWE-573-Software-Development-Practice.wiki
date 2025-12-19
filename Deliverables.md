@@ -1,4 +1,3 @@
-## Deliverables
 
 This section contains all the final documentation for the Hive project:
 
